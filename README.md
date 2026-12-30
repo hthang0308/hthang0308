@@ -1,36 +1,28 @@
-### Hi, I'm Thang Huynh Minh 👋
+### Hi, I'm Thang
 
-<a href="https://www.linkedin.com/in/hthang0308">
-  <img align="left" alt="Thang Huynh's Linkedin" title="Thang Huynh's Linkedin" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />
-</a>
-<a href="https://github.com/hthang0308">
-  <img align="left" alt="Thang Huynh's Github" title="Thang Huynh's Github" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/github.svg" />
-</a>
-<a href="mailto:thang.m.huynh@gmail.com">
-  <img align="left" alt="Thang Huynh's mail" title="Thang Huynh's mail" width="22px" fill="#AB7C94" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/gmail.svg" />
-</a>
-<img align="right" alt="GIF" width="300px" height="300px" src="https://cdn.dribbble.com/users/330915/screenshots/3587000/10_coding_dribbble.gif" />
-<br/>
+Senior full-stack & platform engineer in Ho Chi Minh City. For the last few
+years I've built national-scale government platforms across backend, mobile and
+the infrastructure underneath — and I tend to fly out and launch them in person.
 
-### I am a Backend engineer from Vietnam 🇻🇳
--  **Work :** Web development backend. I also worked with Elasticsearch and Kafka :zap:
--  **Graduate :** Software Engineering (Bachelor Degree) at VNUHCM - University Of Science
--  **Techs :** 
-<img alt="Aws" title="Aws"  width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@3.13.0/icons/amazonaws.svg" /> <img alt="Nodejs" title="Nodejs"  width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/node-dot-js.svg" />        <img alt="Nestjs" title="Nestjs" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@3.13.0/icons/nestjs.svg" />      <img alt="Go" title="Go" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@3.13.0/icons/go.svg" /> <img alt="Linux" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linux.svg" />
+**What I've been building**
 
-####
+- **Sikaflow** — Ghana's MSME tax-compliance POS platform. I own the NestJS
+  backend, the offline-first POS sync, and the Kubernetes platform it runs on. I
+  migrated the ERP off Odoo (a 403-model domain), cut a cross-tenant reporting
+  query from 91s to 0.9s, and run it behind Google-SRE-style SLOs across ~195
+  Prometheus rules.
+- **DRCPass** — DR Congo's national digital ID, a 20-year public-private
+  partnership. I led the squad and built the citizen onboarding flow.
 
-<img alt="stat" src="https://github-readme-stats.vercel.app/api?username=hthang0308&hide=%5B%22contribs%22,%22issues%22%5D&hide_title=true&show_icons=true&hide_border=true" />
+**On GitHub**
 
-<!--
-Here are some ideas to get you started:
+- [grpc-taskq](https://github.com/hthang0308/grpc-taskq) — a small gRPC task
+  queue in Go: worker pool, server-streaming updates, graceful shutdown.
+- [jobscan](https://github.com/hthang0308/jobscan) — a concurrent remote-job
+  scanner in Go that sends me a daily digest.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Mostly work in** TypeScript · NestJS · React / Next.js · Flutter · PostgreSQL ·
+Kubernetes (K3s) · GitOps · Prometheus / Grafana / OpenTelemetry. Picking up Go
+in the open — the two repos above are where.
+
+**Reach me** · [Portfolio](https://huynhminhthang.vercel.app) · [Résumé (PDF)](https://huynhminhthang.vercel.app/cv.pdf) · [LinkedIn](https://www.linkedin.com/in/hthang0308) · thang.m.huynh@gmail.com
